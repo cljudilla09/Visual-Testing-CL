@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "cypress": "^15.2.0",
+    "cypress-image-snapshot": "^4.0.1"
+  }
+}
